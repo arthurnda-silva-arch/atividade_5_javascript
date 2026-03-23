@@ -1,0 +1,24 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f5f5f5;
+}
+
+form{
+  margin: 20px auto;
+  max-width: 500px;
+}
+
+input , select , textarea , button {
+    display: block;
+    padding: 5px;
+    font-size: 14px;
+    margin-top: 15px;
+}
+
+#mensage{
+    color: red;
+}
+
+.sucesso{
+    color: green;
+}
